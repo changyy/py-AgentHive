@@ -19,7 +19,7 @@ alembic==1.15.1
 fakeredis==2.27.0
 
 # Formatter & linters
-black==25.1.0
+black==26.3.1
 isort==6.0.1
 mypy==1.15.0
 flake8==7.1.2
